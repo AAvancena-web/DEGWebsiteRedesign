@@ -3,12 +3,30 @@
   doc.classList.add('js');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // Scroll reveal
+  // Count-up for statistics
+  function countUp(el) {
+    var to = parseInt(el.getAttribute('data-to'), 10);
+    if (reduce || !to) { el.textContent = to; return; }
+    var start = null, dur = 1600;
+    function step(t) {
+      if (!start) start = t;
+      var p = Math.min(1, (t - start) / dur);
+      el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
+      if (p < 1) requestAnimationFrame(step);
+    }
+    el.textContent = '0';
+    requestAnimationFrame(step);
+  }
+
+  // Scroll reveal (+ count-up when a stat appears)
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        if (!e.isIntersecting) return;
+        e.target.classList.add('in');
+        e.target.querySelectorAll('.count').forEach(countUp);
+        io.unobserve(e.target);
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
     items.forEach(function (el) { io.observe(el); });
@@ -16,37 +34,42 @@
     items.forEach(function (el) { el.classList.add('in'); });
   }
 
-  // Nav border + mobile menu offset
+  // Nav + mobile menu
   var nav = document.querySelector('.nav');
-  function onScroll() {
-    nav.classList.toggle('scrolled', window.scrollY > 10);
-    if (!reduce) parallax();
-  }
   function setNavH() { doc.style.setProperty('--nav-h', nav.getBoundingClientRect().bottom + 'px'); }
   window.addEventListener('resize', setNavH);
   setNavH();
-
-  // Close mobile menu after choosing a link
   var btn = document.querySelector('.menu-btn');
   function setMenu(open) { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); setNavH(); }
   btn.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
-  document.querySelector('.nav-links').addEventListener('click', function (e) { if (e.target.tagName === 'A') setMenu(false); });
+  document.querySelector('.nav-links').addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); btn.focus(); } });
 
-  // Gentle parallax on large images
+  // Subtle parallax on the family photo; timeline progress line
   var layers = document.querySelectorAll('[data-parallax] img');
-  function parallax() {
+  var timeline = document.querySelector('.timeline');
+  function onScroll() {
     var vh = window.innerHeight;
-    layers.forEach(function (img) {
-      var r = img.parentElement.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > vh) return;
-      var p = (r.top + r.height / 2 - vh / 2) / vh; // -1..1
-      p = Math.max(-1, Math.min(1, p));
-      img.style.transform = 'translate3d(0,' + (-8 + p * -5) + '%,0)';
-    });
+    if (!reduce) {
+      layers.forEach(function (img) {
+        var r = img.parentElement.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        var p = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));
+        img.style.transform = 'translate3d(0,' + (-8 + p * -6) + '%,0)';
+      });
+    }
+    if (timeline) {
+      var t = timeline.getBoundingClientRect();
+      var pct = Math.max(0, Math.min(1, (vh * 0.6 - t.top) / t.height));
+      timeline.style.setProperty('--tl', (pct * 100).toFixed(1) + '%');
+    }
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+
+  // Case study: product photo and action photo trade places on a slow loop
+  var cp = document.querySelector('.case-photo');
+  if (cp && !reduce) setInterval(function () { if (!cp.matches(':hover')) cp.classList.toggle('alt'); }, 4200);
 
   // Swipe gallery dots
   var track = document.querySelector('.swap-track');

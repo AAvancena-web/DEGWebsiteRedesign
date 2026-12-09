@@ -3,13 +3,17 @@
 A homepage concept with a black background and white type. It works at desktop and mobile widths. It is a static site: `index.html`, `assets/site.css` and `assets/site.js`, served with GitHub Pages.
 
 ## What's in it
-1. **Hero:** a black-and-white portrait with "Husband. Father. Builder.", then a track-record strip and a scrolling "Worked with" band.
-2. **Chapter 01 – Faith & family.**
-3. **Chapter 02 – Ventures:** one full-width, two-column row per venture, alternating image left and right, with all photos in black and white.
-   - Now, AI-powered products: XImpression.ai (lead), HatLab.ai, ShirtLab.ai. On desktop, hovering over the cap shows the stitching; on phones it is a swipe gallery.
-   - The track record follows the current site's order: Makota Co (with the Helly Hansen Odin feature), askBUCK, BUCK One, BUCK Academy, Crown + Co, MyWoodWall, then POW Gloves with Holden Outerwear and Spacecraft Collective.
-4. **Chapter 03 – Recognition:** includes the Press card that links to the Odin feature.
-5. **Contact.**
+The design is premium and editorial: Playfair Display headlines, Inter body text, and a palette of warm white #F7F6F2, stone #E8E5DE, taupe #A49E91, charcoal #343633 and black #171918, with gold as the single accent.
+
+1. **Hero:** a large black-and-white portrait that wipes in on load, with "Husband. Father. *Builder.*", two CTAs, a social rail, a rotating "God first · Family · Business · Balance" badge and a "Scroll to explore" cue.
+2. **Track record:** oversized numbers with thin dividers that count up as you scroll, plus a small step chart of ventures founded by year.
+3. **Worked with:** a brand strip (logo files pending).
+4. **Faith & family:** a stone-colored storytelling section with a large family photo, subtle parallax and a narrow text column.
+5. **Ventures:** XImpression.ai as a large "Current venture" feature (hover reveals the stitching; on phones it's a swipe gallery), with smaller HatLab.ai and ShirtLab.ai cards underneath.
+6. **The journey:** an editorial timeline from 2002 to 2026 (year, venture, role) that alternates full-width image entries with compact two-column ones. A gold progress line fills as you scroll.
+7. **Featured work:** a case study of the Helly Hansen Odin Winter Glove, with the product and action photos crossfading and a list of specs.
+8. **Press:** a magazine-style layout with a lead article and two side items.
+9. **Contact:** "The next chapter. Let's build something meaningful."
 
 ## To do before launch
 - [ ] Replace `assets/img/odin.jpg` with the approved high-res product photo. The current image is a low-res capture from makotaco.com.
@@ -17,5 +21,7 @@ A homepage concept with a black background and white type. It works at desktop a
 - [ ] Replace the cap close-up (`cap-stitch.jpg`) with a real macro shot. The current one is an upscaled crop of the HatLab hero photo.
 - [ ] Confirm the ShirtLab copy. shirtlab.ai currently says "Coming Soon" and describes curated premium blanks.
 - [ ] Add the Crown + Co link (if it has a live site) and the Instagram URL.
+- [ ] Add monochrome logo files for Nike, Helly Hansen, REI and the U.S. Olympic team, once approved.
+- [ ] Add a link to the UW Magazine article.
 - [ ] Swap venture card images (`assets/img/v-*.jpg`) for approved originals. They are screen captures from dustinericgoss.com and each brand's website. ShirtLab uses its logo because its site has no product photos yet.
 - [ ] Remove the concept bar and the `noindex` tag at launch.
