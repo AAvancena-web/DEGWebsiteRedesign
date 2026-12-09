@@ -14,8 +14,9 @@ Dark and light sections alternate (dark hero → warm-white track record → sto
 5. **Ventures:** XImpression.ai, HatLab.ai and ShirtLab.ai share one large feature layout: image, label, name, description, three highlights and a visit button. The image switches sides on each row. On the XImpression row, hovering over the cap reveals the stitching; on phones it is a swipe gallery.
 6. **The journey:** a timeline from 2002 to 2026 where every entry uses the same layout: year and name with a role badge, then the image on the left and the story on the right. A gold progress line fills as you scroll, and each image wipes in.
 7. **Featured work:** a case study of the Helly Hansen Odin Winter Glove, with the product and action photos crossfading and a list of specs.
-8. **Press:** a magazine-style spread. The lead feature is the UW Magazine page, shown tilted as if laid on a table, with its headline and a short pull quote from Dustin. Below it are two cards with images, one for the Helly Hansen case study and one for the BUCK books.
-9. **Contact:** "The next chapter. Let's build something meaningful." with a name, email and message form. The form checks its fields but is not connected to email yet.
+8. **Testimonials:** all seven from the current site. The Helly Hansen and KAVU quotes are large dark cards, and the other five sit in a masonry grid. Each card shows initials, a name and a role.
+9. **Press & recognition:** the UW Magazine lead feature with a pull quote, then cards for the 2010 ESPN story (POW and Gore-Tex), the Helly Hansen case study and the BUCK books, then a "Recognition & service" list: the Gore-Tex license, Vice Chair of the Edmonds Chamber of Commerce board, the UW School of Business Alumni Advisory Board and the GOD FIRST Brotherhood.
+10. **Contact:** "The next chapter. Let's build something meaningful." with a name, email and message form. The form checks its fields but is not connected to email yet.
 
 ## To do before launch
 - [ ] Replace `assets/img/odin.jpg` with the approved high-res product photo. The current image is a low-res capture from makotaco.com.
