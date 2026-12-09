@@ -3,7 +3,7 @@
 A homepage concept with a black background and white type. It works at desktop and mobile widths. It is a static site: `index.html`, `assets/site.css` and `assets/site.js`, served with GitHub Pages.
 
 ## What's in it
-The design is premium and editorial: Playfair Display headlines, Inter body text, and a palette of warm white #F7F6F2, stone #E8E5DE, taupe #A49E91, charcoal #343633 and black #171918, with gold as the single accent.
+Dark and light sections alternate (dark hero → warm-white track record → stone Faith & family → dark ventures → warm-white journey → dark case study → stone press → dark contact). The design is premium and editorial: Playfair Display headlines, Inter body text, and a palette of warm white #F7F6F2, stone #E8E5DE, taupe #A49E91, charcoal #343633 and black #171918, with gold as the single accent.
 
 1. **Hero:** a large black-and-white portrait that wipes in on load, with "Husband. Father. *Builder.*", two CTAs, a social rail, a rotating "God first · Family · Business · Balance" badge and a "Scroll to explore" cue.
 2. **Track record:** oversized numbers with thin dividers that count up as you scroll, plus a small step chart of ventures founded by year.
@@ -13,7 +13,7 @@ The design is premium and editorial: Playfair Display headlines, Inter body text
 6. **The journey:** an editorial timeline from 2002 to 2026 (year, venture, role) that alternates full-width image entries with compact two-column ones. A gold progress line fills as you scroll.
 7. **Featured work:** a case study of the Helly Hansen Odin Winter Glove, with the product and action photos crossfading and a list of specs.
 8. **Press:** a magazine-style layout with a lead article and two side items.
-9. **Contact:** "The next chapter. Let's build something meaningful."
+9. **Contact:** "The next chapter. Let's build something meaningful." with a name, email and message form. The form checks its fields but is not connected to email yet.
 
 ## To do before launch
 - [ ] Replace `assets/img/odin.jpg` with the approved high-res product photo. The current image is a low-res capture from makotaco.com.
@@ -23,5 +23,6 @@ The design is premium and editorial: Playfair Display headlines, Inter body text
 - [ ] Add the Crown + Co link (if it has a live site) and the Instagram URL.
 - [ ] Add monochrome logo files for Nike, Helly Hansen, REI and the U.S. Olympic team, once approved.
 - [ ] Add a link to the UW Magazine article.
+- [ ] Connect the contact form to an email service (for example the Constant Contact form the current site uses).
 - [ ] Swap venture card images (`assets/img/v-*.jpg`) for approved originals. They are screen captures from dustinericgoss.com and each brand's website. ShirtLab uses its logo because its site has no product photos yet.
 - [ ] Remove the concept bar and the `noindex` tag at launch.

@@ -71,6 +71,31 @@
   var cp = document.querySelector('.case-photo');
   if (cp && !reduce) setInterval(function () { if (!cp.matches(':hover')) cp.classList.toggle('alt'); }, 4200);
 
+  // Contact form (concept: validates, but is not connected to an email service yet)
+  var form = document.getElementById('contact-form');
+  if (form) {
+    var status = form.querySelector('.form-status');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var bad = null;
+      form.querySelectorAll('input, textarea').forEach(function (f) {
+        var ok = f.checkValidity() && f.value.trim() !== '';
+        f.closest('.field').classList.toggle('invalid', !ok);
+        f.setAttribute('aria-invalid', !ok);
+        if (!ok && !bad) bad = f;
+      });
+      if (bad) {
+        status.className = 'form-status err';
+        status.textContent = 'Please add your ' + bad.previousElementSibling.textContent.toLowerCase() + '.';
+        bad.focus();
+        return;
+      }
+      status.className = 'form-status';
+      status.textContent = 'Thank you. This is a concept page, so your message was not sent yet.';
+      form.reset();
+    });
+  }
+
   // Swipe gallery dots
   var track = document.querySelector('.swap-track');
   var dots = document.querySelectorAll('.dots i');

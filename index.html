@@ -66,7 +66,7 @@
 </section>
 
 <!-- ============ TRACK RECORD STATS ============ -->
-<section class="record" id="record" aria-labelledby="record-title">
+<section class="record light" id="record" aria-labelledby="record-title">
   <div class="record-left">
     <p class="eyebrow reveal"><span class="rule"></span>Track record</p>
     <h2 id="record-title" class="reveal">A proven record of <em>building</em>.</h2>
@@ -95,7 +95,7 @@
 </section>
 
 <!-- ============ BRAND STRIP ============ -->
-<section class="brands" aria-label="Brands Dustin has worked with">
+<section class="brands light" aria-label="Brands Dustin has worked with">
   <p class="brands-label">Worked with</p>
   <ul class="brand-row">
     <li>NIKE</li>
@@ -107,7 +107,7 @@
 </section>
 
 <!-- ============ FAITH & FAMILY ============ -->
-<section class="family" id="about" aria-labelledby="family-title">
+<section class="family stone" id="about" aria-labelledby="family-title">
   <figure class="family-photo reveal" data-parallax>
     <img src="assets/img/family.jpg" alt="Dustin with his wife Febyolla and their two children on a winter trip" loading="lazy">
   </figure>
@@ -172,7 +172,7 @@
 </section>
 
 <!-- ============ JOURNEY / TIMELINE ============ -->
-<section class="section journey" id="journey" aria-labelledby="journey-title">
+<section class="section journey light" id="journey" aria-labelledby="journey-title">
   <header class="sec-head sec-head-split">
     <div>
       <p class="eyebrow reveal"><span class="rule"></span>The journey</p>
@@ -298,7 +298,7 @@
 </section>
 
 <!-- ============ PRESS ============ -->
-<section class="section press" id="press" aria-labelledby="press-title">
+<section class="section press stone" id="press" aria-labelledby="press-title">
   <header class="sec-head sec-head-split">
     <div>
       <p class="eyebrow reveal"><span class="rule"></span>Press &amp; recognition</p>
@@ -334,11 +334,32 @@
 
 <!-- ============ CONTACT ============ -->
 <section class="contact" id="contact" aria-labelledby="contact-title">
-  <p class="eyebrow reveal"><span class="rule"></span>The next chapter</p>
-  <h2 id="contact-title" class="reveal">Let’s build something <em>meaningful</em>.</h2>
-  <p class="reveal">Whether it’s a business opportunity, a collaboration or simply a conversation, I’d love to hear from you.</p>
-  <a class="btn btn-gold btn-lg reveal" href="https://dustinericgoss.com/" target="_blank" rel="noopener">Send a message <span class="arr" aria-hidden="true">↗</span></a>
-  <p class="contact-social reveal"><a href="https://www.linkedin.com/in/dugoss/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/dustinwillbe" target="_blank" rel="noopener">Facebook</a></p>
+  <div class="contact-inner">
+    <div class="contact-copy">
+      <p class="eyebrow reveal"><span class="rule"></span>The next chapter</p>
+      <h2 id="contact-title" class="reveal">Let’s build something <em>meaningful</em>.</h2>
+      <p class="reveal">Whether it’s a business opportunity, a collaboration or simply a conversation, I’d love to hear from you.</p>
+      <p class="contact-social reveal"><a href="https://www.linkedin.com/in/dugoss/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.facebook.com/dustinwillbe" target="_blank" rel="noopener">Facebook ↗</a></p>
+    </div>
+    <form class="contact-form reveal" id="contact-form" novalidate>
+      <p class="form-title">Send a message</p>
+      <div class="field">
+        <label for="cf-name">Full name</label>
+        <input id="cf-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="cf-email">Email address</label>
+        <input id="cf-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="cf-msg">Message</label>
+        <textarea id="cf-msg" name="message" rows="5" required></textarea>
+      </div>
+      <button class="btn btn-gold btn-lg" type="submit">Send message <span class="arr" aria-hidden="true">→</span></button>
+      <p class="form-status" role="status" aria-live="polite"></p>
+      <p class="form-note"><span class="flag">Pending</span> Connect to the site’s email service before launch</p>
+    </form>
+  </div>
 </section>
 
 </main>
