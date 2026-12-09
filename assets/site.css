@@ -65,7 +65,7 @@ h2{font-size:clamp(40px,5.2vw,76px)}
 a:focus-visible,.swap-gallery:focus-visible,.menu-btn:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:16px var(--gutter);background:rgba(23,25,24,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:16px var(--gutter);background:rgba(23,25,24,.97);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .brand{font:600 24px/1 var(--serif);text-decoration:none;letter-spacing:-.01em}
 .brand span{color:var(--gold)}
 .menu-btn{display:none;background:none;border:0;padding:0;cursor:pointer}
