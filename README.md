@@ -7,9 +7,9 @@ A homepage concept with a black background and white type. It works at desktop a
 
 Dark and light sections alternate (dark hero → warm-white track record → stone Faith & family → dark ventures → warm-white journey → dark case study → stone press → dark contact). The design is premium and editorial: Playfair Display headlines, Inter body text, and a palette of warm white #F7F6F2, stone #E8E5DE, taupe #A49E91, charcoal #343633 and black #171918, with gold as the single accent.
 
-1. **Hero:** a large black-and-white portrait that wipes in on load, with "Husband. Father. *Builder.*", two CTAs, a social rail, a rotating "God first · Family · Business · Balance" badge and a "Scroll to explore" cue.
-2. **Track record:** four oversized numbers in a 2×2 grid with thin dividers. They count up as you scroll.
-3. **Brands & retailers:** a scrolling strip of 18 client logos in their original colors (Nike, Helly Hansen, REI, O’Neill and more), taken from the client wall on makotaco.com. It pauses on hover.
+1. **Hero:** a large black-and-white portrait that wipes in on load, with "Husband. Father. *Builder.*", two CTAs, a rotating "God first · Family · Business · Balance" badge and a "Scroll to explore" cue.
+2. **Track record:** four numbered stat cards in a 2×2 grid. Each has a large serif number with a gold italic "+", a label and a one-line note. The fourth card is dark to anchor the grid. The numbers count up as they scroll in, and on hover a card lifts and a gold bar runs along its bottom edge.
+3. **Brands & retailers:** a scrolling strip of 18 client logos in their original colors (Nike, Helly Hansen, REI, O’Neill and more), taken from the client wall on makotaco.com at full resolution. Each logo is sized by its proportions so they all carry similar visual weight, and the strip pauses on hover.
 4. **Faith & family:** a stone-colored storytelling section with a large family photo, subtle parallax and a narrow text column.
 5. **Ventures:** XImpression.ai as a large "Current venture" feature (hover reveals the stitching; on phones it's a swipe gallery), with smaller HatLab.ai and ShirtLab.ai cards underneath.
 6. **The journey:** an editorial timeline from 2002 to 2026 (year, venture, role) that alternates full-width image entries with compact two-column ones. A gold progress line fills as you scroll.
@@ -23,7 +23,7 @@ Dark and light sections alternate (dark hero → warm-white track record → sto
 - [ ] Replace the cap close-up (`cap-stitch.jpg`) with a real macro shot. The current one is an upscaled crop of the HatLab hero photo.
 - [ ] Confirm the ShirtLab copy. shirtlab.ai currently says "Coming Soon" and describes curated premium blanks.
 - [ ] Add the Crown + Co link (if it has a live site) and the Instagram URL.
-- [ ] Replace the logos in `assets/logos/` with original vector files. The current ones were converted from small images on makotaco.com, and the client should confirm they may be shown.
+- [ ] Confirm the client logos (from makotaco.com) may be shown on Dustin's site.
 - [ ] Add a link to the UW Magazine article.
 - [ ] Connect the contact form to an email service (for example the Constant Contact form the current site uses).
 - [ ] Swap venture card images (`assets/img/v-*.jpg`) for approved originals. They are screen captures from dustinericgoss.com and each brand's website. ShirtLab uses its logo because its site has no product photos yet.
