@@ -141,7 +141,7 @@ a:focus-visible,.swap-gallery:focus-visible,.menu-btn:focus-visible{outline:2px 
 .family h2{margin-bottom:32px}
 .family-photo{margin:0;aspect-ratio:4/5;max-height:860px;border-radius:var(--radius);overflow:hidden}
 .family-photo img{width:100%;height:120%;object-fit:cover;object-position:50% 50%}
-.family-copy{max-width:440px}
+.family-copy{max-width:none}
 .family-copy>p{color:var(--fg-2);font-size:18px;line-height:1.75}
 .family-sign{margin-top:36px!important;padding-top:24px;border-top:1px solid var(--line);font:500 12px/1.6 var(--sans)!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)!important}
 
