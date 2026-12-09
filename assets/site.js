@@ -96,6 +96,44 @@
     });
   }
 
+  // Reviews: equal-height cards; "Read full review" opens the whole quote
+  var dlg = document.querySelector('.review-dialog');
+  var marquee = document.querySelector('.quote-marquee');
+  function checkClamp() {
+    document.querySelectorAll('.quote').forEach(function (q) {
+      var p = q.querySelector('blockquote p'), b = q.querySelector('.q-more');
+      if (p && b) b.hidden = p.scrollHeight <= p.clientHeight + 2;
+    });
+  }
+  window.addEventListener('load', checkClamp);
+  window.addEventListener('resize', checkClamp);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(checkClamp);
+  checkClamp();
+  if (dlg && marquee) {
+    var body = dlg.querySelector('.rd-body'), lastBtn = null;
+    marquee.addEventListener('click', function (e) {
+      var b = e.target.closest('.q-more');
+      if (!b) return;
+      lastBtn = b;
+      var q = b.closest('.quote');
+      body.innerHTML = '';
+      ['.q-top', 'blockquote', 'figcaption'].forEach(function (sel) {
+        var n = q.querySelector(sel);
+        if (n) body.appendChild(n.cloneNode(true));
+      });
+      var name = body.querySelector('figcaption strong');
+      if (name) name.id = 'rd-name';
+      marquee.classList.add('paused');
+      if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    });
+    dlg.querySelector('.rd-close').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+    dlg.addEventListener('close', function () {
+      marquee.classList.remove('paused');
+      if (lastBtn && !lastBtn.closest('[aria-hidden]')) lastBtn.focus();
+    });
+  }
+
   // Swipe gallery dots
   var track = document.querySelector('.swap-track');
   var dots = document.querySelectorAll('.dots i');
