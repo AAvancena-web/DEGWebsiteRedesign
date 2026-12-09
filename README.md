@@ -14,7 +14,7 @@ Dark and light sections alternate (dark hero → warm-white track record → sto
 5. **Ventures:** XImpression.ai, HatLab.ai and ShirtLab.ai share one large feature layout: image, label, name, description, three highlights and a visit button. The image switches sides on each row. On the XImpression row, hovering over the cap reveals the stitching; on phones it is a swipe gallery.
 6. **The journey:** a timeline from 2002 to 2026 where every entry uses the same layout: year and name with a role badge, then the image on the left and the story on the right. A gold progress line fills as you scroll, and each image wipes in.
 7. **Featured work:** a case study of the Helly Hansen Odin Winter Glove, with the product and action photos crossfading and a list of specs.
-8. **Press:** a magazine-style layout with a lead article and two side items.
+8. **Press:** a magazine-style spread. The lead feature is the UW Magazine page, shown tilted as if laid on a table, with its headline and a short pull quote from Dustin. Below it are two cards with images, one for the Helly Hansen case study and one for the BUCK books.
 9. **Contact:** "The next chapter. Let's build something meaningful." with a name, email and message form. The form checks its fields but is not connected to email yet.
 
 ## To do before launch
