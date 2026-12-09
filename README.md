@@ -18,6 +18,8 @@ Dark and light sections alternate (dark hero → warm-white track record → sto
 9. **Press & recognition:** the UW Magazine lead feature with a pull quote, then cards for the 2010 ESPN story (POW and Gore-Tex), the Helly Hansen case study and the BUCK books, then a "Recognition & service" list: the Gore-Tex license, Vice Chair of the Edmonds Chamber of Commerce board, the UW School of Business Alumni Advisory Board and the GOD FIRST Brotherhood.
 10. **Contact ("The next chapter"):** a dark section with a faded portrait, a gold glow. The headline, a short details list (based in, connect, open to) and a white form card with a gold top edge sit on top. The form checks its fields but is not connected to email yet.
 
+**On phones:** every section shows its text first and the image after it. Reviews are stacked rather than scrolling, so all seven are visible.
+
 ## To do before launch
 - [ ] Replace `assets/img/odin.jpg` with the approved high-res product photo. The current image is a low-res capture from makotaco.com.
 - [ ] Verify the award caption against a dated copy of the article. The caption would read: SKI Magazine, "Best Overall" in "The 9 Best Ski Gloves and Mittens of 2026". The URL was skimag.com/gear/best-ski-gloves-and-mittens/, and it now redirects to the 2027 roundup.

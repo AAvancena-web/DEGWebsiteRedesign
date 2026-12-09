@@ -367,7 +367,7 @@ a:focus-visible,.swap-gallery:focus-visible,.menu-btn:focus-visible{outline:2px 
 }
 @media (max-width:960px){
   .hero{grid-template-columns:1fr;min-height:0;padding:28px var(--gutter) 96px}
-  .hero-media{order:-1;height:62vh;min-height:420px}
+  .hero-media{height:62vh;min-height:420px}
   .badge{right:12px;bottom:-40px;width:116px;height:116px}
   .scroll-cue{display:none}
   .record,.family,.feature-venture,.case,.press-feature,.sec-head-split,.contact-inner{grid-template-columns:1fr}
@@ -466,3 +466,27 @@ section[id],article[id]{scroll-margin-top:76px}
 .group-grid a:hover{transform:translateY(-4px)}
 .group-grid img{display:block;height:var(--h,64px);width:auto;max-width:none;mix-blend-mode:multiply}
 @media (max-width:720px){.group-grid{gap:24px 28px}.group-grid img{display:block;height:var(--h,64px);width:auto;max-width:none;mix-blend-mode:multiply}
+
+/* ===== phones & small tablets: content first, image after ===== */
+@media (max-width:960px){
+  .hero-media{order:2;margin-top:40px}
+  .hero-copy{margin-top:0}
+  .family-photo{order:2}
+  .feature-venture .fv-img,.feature-venture .swap-gallery,.feature-venture.fv-flip .fv-img{order:2;border-bottom:0;border-top:1px solid rgba(247,246,242,.55)}
+  .tl-body{grid-template-areas:"head" "text" "img"}
+  .tl-img{margin:24px 0 0}
+  .case-photo{order:2}
+  .press-feature .press-page{order:2}
+  .press-card figure{order:2}
+}
+
+/* ===== phones: show every review, no scrolling ===== */
+@media (max-width:720px){
+  .testimonials{padding-left:var(--gutter);padding-right:var(--gutter)}
+  .testimonials .sec-head{padding:0}
+  .quote-marquee{overflow:visible;padding:0;-webkit-mask-image:none;mask-image:none}
+  .quote-track{flex-direction:column;width:auto;padding:0;gap:16px;animation:none}
+  .quote[aria-hidden]{display:none}
+  .quote{width:100%;height:auto;min-height:0}
+  .quote:hover{transform:none}
+}
