@@ -7,7 +7,7 @@ Dark and light sections alternate (dark hero → warm-white track record → sto
 
 1. **Hero:** a large black-and-white portrait that wipes in on load, with "Husband. Father. *Builder.*", two CTAs, a social rail, a rotating "God first · Family · Business · Balance" badge and a "Scroll to explore" cue.
 2. **Track record:** oversized numbers with thin dividers that count up as you scroll, plus a small step chart of ventures founded by year.
-3. **Worked with:** a brand strip (logo files pending).
+3. **Brands & retailers:** a scrolling strip of 18 monochrome client logos (Nike, Helly Hansen, REI, O’Neill and more), taken from the client wall on makotaco.com. It pauses on hover.
 4. **Faith & family:** a stone-colored storytelling section with a large family photo, subtle parallax and a narrow text column.
 5. **Ventures:** XImpression.ai as a large "Current venture" feature (hover reveals the stitching; on phones it's a swipe gallery), with smaller HatLab.ai and ShirtLab.ai cards underneath.
 6. **The journey:** an editorial timeline from 2002 to 2026 (year, venture, role) that alternates full-width image entries with compact two-column ones. A gold progress line fills as you scroll.
@@ -21,8 +21,10 @@ Dark and light sections alternate (dark hero → warm-white track record → sto
 - [ ] Replace the cap close-up (`cap-stitch.jpg`) with a real macro shot. The current one is an upscaled crop of the HatLab hero photo.
 - [ ] Confirm the ShirtLab copy. shirtlab.ai currently says "Coming Soon" and describes curated premium blanks.
 - [ ] Add the Crown + Co link (if it has a live site) and the Instagram URL.
-- [ ] Add monochrome logo files for Nike, Helly Hansen, REI and the U.S. Olympic team, once approved.
+- [ ] Replace the logos in `assets/logos/` with original vector files. The current ones were converted from small images on makotaco.com, and the client should confirm they may be shown.
 - [ ] Add a link to the UW Magazine article.
 - [ ] Connect the contact form to an email service (for example the Constant Contact form the current site uses).
 - [ ] Swap venture card images (`assets/img/v-*.jpg`) for approved originals. They are screen captures from dustinericgoss.com and each brand's website. ShirtLab uses its logo because its site has no product photos yet.
-- [ ] Remove the concept bar and the `noindex` tag at launch.
+- [ ] Remove the `noindex` tag at launch.
+
+Notes: the on-page "Pending" markers have been removed. The SKI Magazine award line is left off the page entirely until it is verified.
