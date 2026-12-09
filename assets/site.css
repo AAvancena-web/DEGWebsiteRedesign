@@ -327,7 +327,7 @@ a:focus-visible,.swap-gallery:focus-visible,.menu-btn:focus-visible{outline:2px 
 }
 
 /* ============ CONTACT ============ */
-.contact{position:relative;overflow:hidden;background:var(--ink);padding:clamp(110px,13vw,180px) var(--gutter)}
+.contact{position:relative;overflow:hidden;background:var(--ink);padding:clamp(96px,10vw,140px) var(--gutter) clamp(56px,6vw,88px)}
 .contact-bg{position:absolute;inset:0;pointer-events:none}
 .contact-bg img{position:absolute;left:0;top:0;width:55%;height:100%;object-fit:cover;object-position:50% 20%;filter:grayscale(1) contrast(1.05);opacity:.22}
 .contact-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 70% at 78% 50%,rgba(214,176,98,.16),transparent 70%),linear-gradient(90deg,rgba(15,17,16,.35) 0%,var(--ink) 58%)}
