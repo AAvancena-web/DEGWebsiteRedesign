@@ -3,12 +3,15 @@
 A homepage concept with a black background and white type. It works at desktop and mobile widths. It is a static site: `index.html`, `assets/site.css` and `assets/site.js`, served with GitHub Pages.
 
 ## What's in it
-- A black-and-white portrait at the top, with gentle parallax as you scroll.
-- An About section with Dustin's faith and family story.
-- A Ventures section. XImpression.ai has the lead card, with HatLab.ai and ShirtLab.ai directly below it.
-- The signature cap visual. On desktop, hovering over the finished cap reveals a close-up of its stitching. On phones it becomes a swipeable two-image gallery.
-- A Makota Co section with the Helly Hansen Odin Winter Glove feature.
-- A Press & Recognition card that links to the Makota feature.
+The page tells Dustin's story in chapters:
+1. **Hero:** a black-and-white portrait with "Husband. Father. Builder.", then a track-record strip (20+ years, 12 brands, 30+ product lines, 4 best-selling books) and a scrolling "Worked with" band (Nike, Helly Hansen, REI, U.S. Olympic Snowboarding Team).
+2. **Chapter 01 – Faith & family.**
+3. **Chapter 02 – The journey:** one full-width row per venture in date order (POW 2002 → Makota 2015 → MyWoodWall 2016 → BUCK Academy 2019 → Crown + Co 2020 → BUCK One 2021 → askBUCK 2026). Each row gives Dustin's role, the story and proof points. Short lines between the rows connect one chapter to the next. The Helly Hansen Odin feature sits under Makota.
+4. **Chapter 03 – Today:** XImpression.ai has the lead row, and HatLab.ai and ShirtLab.ai sit directly below it. On desktop, hovering over the cap reveals the stitching; on phones it is a swipe gallery.
+5. **Chapter 04 – Recognition:** includes the Press card that links to the Odin feature.
+6. **Contact.**
+
+Images wipe in as you scroll, and the big years are outlined numbers that light up on hover.
 
 ## To do before launch
 - [ ] Replace `assets/img/odin.jpg` with the approved high-res product photo. The current image is a low-res capture from makotaco.com.
