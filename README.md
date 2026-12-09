@@ -16,5 +16,5 @@ A homepage concept with a black background and white type. It works at desktop a
 - [ ] Replace the cap close-up (`cap-stitch.jpg`) with a real macro shot. The current one is an upscaled crop of the HatLab hero photo.
 - [ ] Confirm the ShirtLab copy. shirtlab.ai currently says "Coming Soon" and describes curated premium blanks.
 - [ ] Add the Crown + Co link (if it has a live site) and the Instagram URL.
-- [ ] Optional: add a photo or logo to each portfolio card.
+- [ ] Swap venture card images (`assets/img/v-*.jpg`) for approved originals. They are screen captures from dustinericgoss.com and each brand's website. ShirtLab uses its logo because its site has no product photos yet.
 - [ ] Remove the concept bar and the `noindex` tag at launch.
